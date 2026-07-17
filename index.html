@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patrick Callaghan Portfolio</title>
+
+<style>
+:root {
+	--bg: #f5f7fa;
+	--panel: #ffffff;
+	--panel-hover: #f8fafc;
+	--text: #1f2937;
+	--muted: #6b7280;
+	--accent: #2563eb;
+	--border: #dbe3ec;
+	--radius: 14px;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+.date {
+	color: var(--muted);
+	font-size: .9rem;
+	margin-bottom: 10px;
+}
+body {
+	background: var(--bg);
+	color: var(--text);
+	font-family: system-ui, sans-serif;
+	line-height: 1.6;
+	padding: 48px 24px;
+}
+
+.container {
+	max-width: 1200px;
+	margin: auto;
+}
+
+header {
+	margin-bottom: 0px;
+}
+
+h1 {
+	font-size: 3rem;
+	margin-bottom: 0px;
+}
+
+.subtitle {
+	color: var(--muted);
+	max-width: 700px;
+	margin-bottom: 24px;
+}
+
+.links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+}
+
+.links a {
+	color: var(--accent);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.links a:hover {
+	text-decoration: underline;
+}
+
+h2 {
+	margin-bottom: 24px;
+	font-size: 2rem;
+}
+
+.projects {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+}
+
+.project {
+	display: flex;
+	gap: 40px;
+	align-items: stretch;
+
+	background: var(--panel);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+	padding: 16px;
+
+	transition: transform .2s, box-shadow .2s;
+}
+
+.project:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+	background: var(--panel-hover);
+}
+
+.content {
+	flex: 1;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.content h3 {
+	margin-bottom: 0px;
+}
+
+.description {
+	color: var(--muted);
+	margin-bottom: 16px;
+}
+
+.tech {
+	font-size: .9rem;
+	font-weight: 600;
+	margin-bottom: 16px;
+}
+
+.project-links span {
+	color: var(--muted);
+}
+
+.project-links {
+	display: flex;
+	gap: 16px;
+}
+
+.project-links a {
+	color: var(--accent);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.project-links a:hover {
+	text-decoration: underline;
+}
+
+.media {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.media img,
+.media video {
+	display: block;
+	max-width: 100%;
+	max-height: 300px;
+	object-fit: contain;
+	border-radius: 12px;
+	background: #000;
+}
+
+footer {
+	margin-top: 80px;
+	text-align: center;
+	color: var(--muted);
+}
+
+@media (max-width: 900px) {
+	.project {
+		flex-direction: column;
+	}
+
+	.media {
+		order: -1;
+	}
+}</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<header>
+	<h1>Patrick Callaghan</h1>
+</header>
+<h2>Portfolio</h2>
+
+<div class="projects">
+
+<div class="project">
+
+	<div class="content">
+		<h3>HELLTYRES</h3>
+    
+    <div class="date">
+      Released 6th June 2026
+    </div>
+
+    <div class="tech">
+			Godot 4 • GDScript
+    </div>
+
+
+		<p class="description">
+			HELLTYRES is a fast-paced racing game, developed over the course of around 2 months for Newgrounds Low Poly Day 2026. The game attracted large amounts of attention on social media and was well received by players on release. The game won the 2nd place prize for Low Poly Day 2026.
+		</p>
+
+		<div class="project-links">
+			<a href="https://www.newgrounds.com/portal/view/1035788" target="_blank" rel="noopener noreferrer">View on Newgrounds.com</a>
+		</div>
+	</div>
+
+	<div class="media">
+		<video autoplay muted loop playsinline>
+			<source src="helltyres trailer.mp4" type="video/webm">
+			Your browser does not support the video tag.
+		</video>
+	</div>
+
+</div>
+
+
+<div class="project">
+
+	<div class="content">
+		<h3>LootSlime</h3>
+
+    <div class="date">
+      Released 3rd April 2026
+    </div>
+
+    <div class="tech">
+			PICO-8 • Lua
+    </div>
+
+		<p class="description">
+			LootSlime is a mini-metroidvania developed in around 1 month. The game was well received by the PICO-8 community, and is an officially featured game on the PICO-8 cart browser and website.
+      Prior to this project, I had no experience developing in Lua or PICO-8 whatsover, and I was proud of my ability to quickly adapt to a new development environment.
+		</p>
+
+		<div class="project-links">
+			<a href="https://www.lexaloffle.com/bbs/?pid=187124" target="_blank" rel="noopener noreferrer">View on lexaloffle.com</a>
+      <span>•</span>
+			<a href="https://treacl.itch.io/lootslime" target="_blank" rel="noopener noreferrer">View on itch.io</a>
+      <span>•</span>
+			<a href="https://www.newgrounds.com/portal/view/1027082" target="_blank" rel="noopener noreferrer">View on Newgrounds.com</a>
+		</div>
+	</div>
+
+	<div class="media">
+		<img src="lootslime trailer.gif" alt="">
+	</div>
+
+</div>
+<div class="project">
+
+	<div class="content">
+		<h3>Dongbo's King Of Swing</h3>
+
+    <div class="date">
+      Released 5 March 2026
+    </div>
+
+    <div class="tech">
+			Godot 4 • GDScript
+    </div>
+
+		<p class="description">
+      This is a single-button arcade game developed in around a week. It was just a silly little project, but was fun to work on, and it helped me gain experience developing projects in a short time span.
+		</p>
+
+		<div class="project-links">
+			<a href="https://treacl.itch.io/dongbos-king-of-swing" target="_blank" rel="noopener noreferrer">View on itch.io</a>
+      <span>•</span>
+			<a href="https://www.newgrounds.com/portal/view/1022072" target="_blank" rel="noopener noreferrer">View on Newgrounds.com</a>
+		</div>
+	</div>
+
+	<div class="media">
+		<video autoplay muted loop playsinline>
+			<source src="dongbos.mp4" type="video/webm">
+			Your browser does not support the video tag.
+		</video>
+	</div>
+
+</div>
+
+<div class="project">
+
+	<div class="content">
+		<h3>Unreleased LootSlime Godot Port</h3>
+
+    <div class="date">
+      Unreleased
+    </div>
+
+    <div class="tech">
+			Godot 4 • GDScript
+    </div>
+
+		<p class="description">
+      This is a WIP port of LootSlime to the Godot engine. I am planning to turn it into a simple infinite-runner style arcade game, rather than a metroidvania.
+		</p>
+	</div>
+
+	<div class="media">
+		<video autoplay muted loop playsinline>
+			<source src="lootslime.webm" type="video/webm">
+			Your browser does not support the video tag.
+		</video>
+	</div>
+
+</div>
+
+<div class="project">
+
+	<div class="content">
+		<h3>Chopikoji gardens</h3>
+
+    <div class="date">
+      Unreleased
+    </div>
+
+    <div class="tech">
+			Godot 4 • GDScript
+    </div>
+
+		<p class="description">
+      This is an incremental/idle game which I abandoned after around 2 months of development, due to failing to the project failing to garner enough attention.
+      Despite this, I learned a great deal while working on this project, and it massively helped to improve my development skills.
+		</p>
+	</div>
+
+	<div class="media">
+		<video autoplay muted loop playsinline>
+			<source src="chopi.mp4" type="video/webm">
+			Your browser does not support the video tag.
+		</video>
+	</div>
+
+</div>
+
+<div class="project">
+
+	<div class="content">
+		<h3>Techno Runner</h3>
+
+    <div class="date">
+      Unreleased
+    </div>
+
+    <div class="tech">
+			Godot 4 • GDScript
+    </div>
+
+		<p class="description">
+      Techno Runner is the first major project I developed in Godot. I spent around 3 months developing it, before deciding to move on to different projects.
+      I learnt a huge amount whilst working on this project, and would like to go back and finish it for a public release one day.
+		</p>
+	</div>
+
+	<div class="media">
+		<video autoplay muted loop playsinline>
+			<source src="lobbo.mp4" type="video/webm">
+			Your browser does not support the video tag.
+		</video>
+	</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+</footer>
+
+</div>
+
+</body>
+</html>
